@@ -1,0 +1,53 @@
+# .NET / MSBuild build outputs and caches
+bin/
+obj/
+publish/
+packages/
+*.dll
+*.pdb
+*.exe
+*.so
+*.dylib
+*.nupkg
+
+# Godot / MegaDot caches and exported packs
+.godot/
+.mono/
+/android/
+*.pck
+*.ctex
+
+# Steam Workshop staging and upload artifacts
+dist/
+*.vdf
+*.zip
+*.7z
+*.tar.gz
+
+# Local machine path overrides & personal AI rules
+Directory.Build.props
+local.props
+GEMINI.md
+
+# IDE / Editor / AI tool directories and user files
+.vs/
+.vscode/
+.idea/
+.gemini/
+.editorconfig
+Properties/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Game assembly metadata & logs (never commit base game files)
+sts2.xml
+sts2.deps.json
+sts2.runtimeconfig.json
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
